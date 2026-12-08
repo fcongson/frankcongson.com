@@ -12,7 +12,7 @@ keywords:
   - building with ai
   - claude
 published: true
-title: 'Building Glint'
+title: 'Building Glint, a raw-first iPhone camera app'
 description: 'Building Glint, a raw-first iPhone camera app, with AI when I had never built an iOS app'
 date: 2026-11-17
 slug: building-glint
@@ -123,7 +123,7 @@ Here's what I took from each:
 
 <Section>
 
-_Deep dive coming: how I designed the controls by drawing inspiration from real cameras._
+_Deep dive: [Designing Glint like a camera](https://frankcongson.com/blog/designing-glint-like-a-camera)._
 
 ## Building it without knowing how
 
@@ -132,12 +132,12 @@ I'm an experienced developer, and I've built plenty of things on the web, but I'
 A few things made it work:
 
 - **Expect it to break, and keep going.** The first version didn't even build. I pasted the error messages back to Claude and, a few rounds later, it was running on my phone.
-- **Ask how the experts do it.** My first focus peaking feature was invented from scratch and wasn't accurate. Once I asked how camera makers do it, the next version just worked.
+- **Start from known solutions.** My first focus peaking feature was invented from scratch and wasn't accurate. Once I asked how camera makers do it, the next version just worked.
 - **Mock it up first.** Trying a few layouts on a canvas settled in minutes what would have taken days in code.
 - **Test on the real phone.** The warnings for blown-out highlights were slow to react, and our first three guesses about why were all wrong. Measuring on the phone showed the real cause, and it was a surprise: the iPhone's idea of pure white isn't the brightest value you'd expect.
 - **Tidy as you go.** Every few features, I had Claude reorganise the code, check it against Apple's own guidance, and write tests, so the app stayed solid as it grew.
 
-_Deep dive coming: building an iOS app with AI when you don't know iOS._
+_Deep dive: [Building an iOS app with AI when you don't know iOS](https://frankcongson.com/blog/building-an-ios-app-with-ai)._
 
 ## Fast, and kind to the battery
 
@@ -157,6 +157,6 @@ Glint started as a camera app for myself, to solve a problem I had with the defa
 
 I'm also playing with the idea of putting it on the App Store. That means joining the Apple Developer Program, which costs US$99 a year, so I need to think through a business model that covers it. I'll keep you posted on how it goes.
 
-In my next post, I'll go deeper on my design iterations and how I drew inspiration from real cameras to get the controls just right.
+If you want more, I wrote about the design in [Designing Glint like a camera](https://frankcongson.com/blog/designing-glint-like-a-camera), and about the engineering in [Building an iOS app with AI when you don't know iOS](https://frankcongson.com/blog/building-an-ios-app-with-ai).
 
 </Section>

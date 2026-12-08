@@ -1,0 +1,92 @@
+---
+seo:
+  image: '../../images/glint-hero-post3-first-prompt.png'
+  alt_text: 'My first prompt to Claude, next to the Glint camera app'
+keywords:
+  - glint
+  - ios
+  - swift
+  - building with ai
+  - claude
+  - xcode
+  - testing
+published: true
+title: "Building an iOS app with AI when you don't know iOS"
+description: "I never wrote a line of Swift for Glint. Here's how I worked with Claude: focusing on product and outcomes, and building in engineering excellence without writing the code."
+date: 2026-12-08
+slug: building-an-ios-app-with-ai
+featured_image: '../../images/glint-hero-post3-first-prompt.png'
+alt_text: 'My first prompt to Claude, next to the Glint camera app'
+image_caption: 'Where it started: my first prompt to Claude, and Glint as it is now.'
+excerpt: "I've always wanted to build an iOS app but never had time to learn Swift. Claude wrote all of it. Here's how I directed the build, and what I learned."
+---
+
+<Section>
+
+I've always wanted to build an iOS app, but I've never had the time to learn Swift. With Claude, I didn't need to write a single line of Swift. Claude wrote all of it, and I could focus on the product, the app itself, and the feel of the camera.
+
+This post covers the process I went through with Claude: how I focused on product thinking and outcomes, how I built in engineering excellence without writing the code, and what I learned along the way.
+
+Have a read of [the first post](https://frankcongson.com/blog/building-glint) if you want the full picture of this journey. If you want to see the design thinking that went into this build, have a read of [the second post](https://frankcongson.com/blog/designing-glint-like-a-camera).
+
+## The question
+
+It all started with a question. I opened a Claude chat and asked:
+
+> "Are you able to help me build an iOS app that can use the iphone camera without all of the image pipelines that apple uses to process photos?" — My first prompt to Claude
+
+The answer was yes 🙌. Well, mostly yes. The app could capture a raw image, but we couldn't bypass some of the basic processing the iPhone does before the app sees what has been captured. It was close enough to raw sensor data, and that gave me a good foundation to build on.
+
+## Working with Claude
+
+I didn't write the code, Claude did. I set the direction. I defined the product roadmap, the delivery, and the outcomes. I imagine this is how Steve Jobs felt when working with Steve Wozniak: Jobs saw what the product could become, and Woz built it 🍎.
+
+> "You've got to start with the customer experience and work backwards to the technology." — Steve Jobs, WWDC 1997
+
+Claude is still a tool, and I had to learn the best way to use it. The way I use Claude now is different from the way I used it at the beginning of this journey.
+
+**The Claude app** is where I started — in a chat session. Initially, Claude gave me a zip file with all of the SwiftUI project contents. I quickly gave Claude a directory to work from and asked it to generate the project contents there. There wasn't an existing Xcode project, so I had to configure everything manually with Claude's help. All of that manual effort led me to try Claude in Xcode.
+
+**Claude in Xcode** made it easier to configure the project and to debug any issues. Claude had more visibility into the problems Xcode ran into. I no longer had to paste errors into the Claude app, and I didn't have to configure project settings myself.
+
+**Claude Code** has direct access to my coding tools, including Xcode. It's what I use now to build Glint, together with the Claude app for ideation and mockups. It runs Xcode for me, and it handles git, pull requests, and automated on-device tests. I almost never open Xcode myself anymore.
+
+## Focusing on product thinking and outcomes
+
+This is where it felt good to build. I didn't have to spend energy thinking about implementation details, which meant I could focus on better product outcomes: what the app should do, how it should feel, and whether it met my expectations. I like to start with the product and the problems it's trying to solve, so working with Claude in this way was perfect 🤝.
+
+Everything that Claude implemented I tested on my actual iPhone. This is how I verified that Claude was building the right thing. If it didn't feel right, we would iterate until we got there. I love this way of building: the fast iterations, and the rough first implementations that evolve into a delightful UX. It's what I love about product development.
+
+It felt great to be testing the app I was building in the real world. I was taking photos of my kids at events, at the playground, at the beach, wherever we happened to be. If I found any issues, I would ask Claude — on my phone — to create a GitHub issue that we could resolve later. It felt like magic 🪄.
+
+## Blending product thinking with implementation
+
+There were two features I needed to scope carefully with Claude to get the implementation and outcomes right: focus peaking and zebra stripes for blown-out highlights. These were more complex features, and Claude didn't get them right in the first few iterations. That led me to understand the implementation more deeply, less from a code perspective and more from an algorithmic one. Claude was inventing its own algorithms for focus peaking and zebra stripes. Once I realised it was inventing something that should be a solved problem, I asked a different question:
+
+> "Shouldn't we be doing most things the way cameras do?" — My prompt to Claude
+
+Once Claude started from known solutions, the outcomes became significantly better. Instead of focusing on how to implement focus peaking and zebra stripes from scratch, Claude could focus on making both performant.
+
+## Engineering excellence without writing the code
+
+I didn't read any of the code, but I did look at how the project was structured. Initially, everything was being written into a few massive files, and that wasn't going to work for me. I gave Claude a set of principles to follow:
+
+- Use SwiftUI best practices.
+- Follow Apple Developer guidelines.
+- Maintain single responsibility, code separation, and modularisation.
+- Keep the code DRY (don't repeat yourself).
+- Testing — automated unit and UI tests. When we find a bug, add a test to prevent regressions.
+- Performance — this app needs to be fast, to capture moments that pass quickly.
+- Energy use — this app also needs to be mindful of battery usage.
+
+Every few features, I asked Claude to tidy up. That meant splitting big files into small ones and making sure responsibilities were clearly separated. One screen file went from 533 lines to 50. I also made sure we added tests for what each feature should do, so a later change couldn't quietly break something that already worked. And every time we found a bug, we fixed it and added a test. By the end there were 208 tests.
+
+Later I asked for a full review of the code against how Apple recommends building camera apps. It came back as three clean changes: handling interruptions and errors properly, using less memory and battery, and splitting the code up by responsibility. I merged all three.
+
+Getting these engineering foundations in place allowed Claude to build new features that continued to align with the underlying principles. Engineering excellence, built in ✨. And with all of the tests in place, I had more confidence to experiment and iterate faster.
+
+## Product engineering
+
+This is the new world of software development. I've seen new role titles appearing, like "Product Engineer". We've shifted from a world where software developers write lines of well-crafted code to one where software developers have a strong understanding of the product they're building and can create a plan to build it. This is where I felt out of place in the past. I wanted to build products. I didn't necessarily want to write lines of code. I'm a product thinker, and I like where software development is headed.
+
+</Section>
