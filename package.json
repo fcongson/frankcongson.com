@@ -7,7 +7,7 @@
   "dependencies": {
     "@fcongson/lagom-brands": "^1.0.0",
     "@fcongson/lagom-tokens": "^2.0.0",
-    "@fcongson/lagom-ui": "^2.0.0",
+    "@fcongson/lagom-ui": "^2.1.0",
     "@fortawesome/fontawesome-svg-core": "^7.3.0",
     "@fortawesome/free-brands-svg-icons": "^7.3.0",
     "@fortawesome/react-fontawesome": "^3.3.1",
@@ -15,6 +15,7 @@
     "@sentry/nextjs": "^10.63.0",
     "framer-motion": "^12.42.2",
     "gray-matter": "^4.0.3",
+    "image-size": "^2",
     "next": "16.4.6",
     "next-mdx-remote": "^6.0.0",
     "react": "^19.2.7",

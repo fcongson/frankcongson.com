@@ -1,6 +1,14 @@
 'use client'
 
-import { Container, ImageCaption, Quote, Section } from '@fcongson/lagom-ui'
+import {
+  Container,
+  ImageCaption,
+  ImageGallery,
+  ImageGalleryItem,
+  ImageGalleryRow,
+  Quote,
+  Section,
+} from '@fcongson/lagom-ui'
 import { renderCaption } from 'components/CaptionText'
 import { FillImageBox } from 'components/FillImageBox'
 import { NextLinkAdapter } from 'components/NextLinkAdapter'
@@ -71,6 +79,43 @@ const MdxImageCaption: React.FunctionComponent<{
     />
   )
 }
+
+type GalleryImage = {
+  image: string
+  altText?: string
+  caption?: string
+  width: number
+  height: number
+}
+
+// Rendered by MdxImageGallery (mdx-gallery.tsx), which reads the image sizes on the server.
+export const GalleryRows: React.FunctionComponent<{
+  rows: GalleryImage[][]
+  emphasized?: boolean
+  fullwidth?: boolean
+}> = ({ rows, emphasized, fullwidth }) => (
+  <ImageGallery emphasized={emphasized} fullwidth={fullwidth}>
+    {rows.map((row, rowIndex) => (
+      <ImageGalleryRow key={rowIndex}>
+        {row.map(({ image, altText, caption, width, height }, index) => (
+          <ImageGalleryItem
+            key={index}
+            // lagom-ui types `caption` as a string but renders it as children, so links in it work.
+            caption={renderCaption(caption) as string}
+            image={
+              isGif(image) ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={resolveImagePath(image)} alt={altText ?? ''} width={width} height={height} />
+              ) : (
+                <Image src={resolveImagePath(image)!} alt={altText ?? ''} width={width} height={height} />
+              )
+            }
+          />
+        ))}
+      </ImageGalleryRow>
+    ))}
+  </ImageGallery>
+)
 
 const internalDomain = 'https://frankcongson.com'
 
