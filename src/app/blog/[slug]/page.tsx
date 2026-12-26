@@ -6,6 +6,7 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import { MDXRemote } from 'next-mdx-remote/rsc'
 import { MdxBlockquote, MdxImage, MdxImageCaption, MdxLink, MdxLinkComponent, MdxSection } from './mdx-components'
+import { MdxImageGallery, MdxImageGalleryItem, MdxImageGalleryRow } from './mdx-gallery'
 import { PostShell } from './post-shell'
 import { Children, isValidElement } from 'react'
 
@@ -22,6 +23,9 @@ const mdxComponents = {
   p: MdxParagraph,
   img: MdxImage,
   ImageCaption: MdxImageCaption,
+  ImageGallery: MdxImageGallery,
+  ImageGalleryRow: MdxImageGalleryRow,
+  ImageGalleryItem: MdxImageGalleryItem,
   blockquote: MdxBlockquote,
   a: MdxLink,
   Link: MdxLinkComponent,

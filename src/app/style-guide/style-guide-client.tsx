@@ -6,6 +6,9 @@ import {
   FeaturedSection,
   Hero,
   ImageCaption,
+  ImageGallery,
+  ImageGalleryItem,
+  ImageGalleryRow,
   LinkButton,
   PageHeader,
   Quote,
@@ -64,6 +67,12 @@ const SampleImage: React.FunctionComponent<{ aspectRatio?: string; style?: React
   <FillImageBox $aspectRatio={aspectRatio} style={style}>
     <Image src={resolveImagePath('sample-image.jpg') ?? ''} alt='Sample image' fill style={{ objectFit: 'cover' }} />
   </FillImageBox>
+)
+
+// The gallery sizes each image by its shape. These placeholders fill whatever box they're given, so the
+// shape is passed as `ratio`.
+const sampleGalleryItem = (ratio: number, caption?: string) => (
+  <ImageGalleryItem ratio={ratio} image={<SampleImage />} caption={caption} />
 )
 
 // FeaturedSection's `imageAsBackground` variant has no intrinsic height of its
@@ -350,6 +359,57 @@ export const StyleGuideClient: React.FunctionComponent<{ posts: Post[] }> = ({ p
         caption='Fullwidth. Lorem ipsum dolor sit amet'
         fullwidth
       />
+
+      {/* Image Gallery */}
+      <Section>
+        <Container_StyleGuide theme={theme}>
+          <FeaturedSection>
+            <CallToAction
+              header='Image Gallery.'
+              text={[
+                'Rows of captioned images using the ',
+                <code key='c'>{'<ImageGallery />'}</code>,
+                ' component. Images in a row share a height, and each is sized by its shape.',
+              ]}
+              actionLink='#image-gallery'
+              actionText='↓'
+            />
+          </FeaturedSection>
+        </Container_StyleGuide>
+      </Section>
+      <Section>
+        <Container id='image-gallery'>
+          <h2>Variations</h2>
+          <p>
+            Like <code>{'<ImageCaption />'}</code>, the default gallery stays within the container, the{' '}
+            <code>emphasized</code> gallery expands beyond it on larger screens, and the <code>fullwidth</code> gallery
+            spans the viewport. Rows hold up to three images, or four when <code>fullwidth</code>, and stack on narrow
+            screens. Captions are optional.
+          </p>
+        </Container>
+      </Section>
+      <ImageGallery>
+        <ImageGalleryRow>
+          {sampleGalleryItem(3 / 2, 'Default. Landscape')}
+          {sampleGalleryItem(4 / 5, 'Portrait')}
+        </ImageGalleryRow>
+        <ImageGalleryRow>{sampleGalleryItem(16 / 9, 'A row with one image')}</ImageGalleryRow>
+      </ImageGallery>
+      <ImageGallery emphasized>
+        <ImageGalleryRow>
+          {sampleGalleryItem(1, 'Emphasized. Square')}
+          {sampleGalleryItem(3 / 2)}
+          {sampleGalleryItem(1)}
+        </ImageGalleryRow>
+      </ImageGallery>
+      <ImageGallery fullwidth>
+        <ImageGalleryRow>
+          {sampleGalleryItem(3 / 2, 'Fullwidth')}
+          {sampleGalleryItem(1)}
+          {sampleGalleryItem(4 / 5)}
+          {sampleGalleryItem(3 / 2)}
+        </ImageGalleryRow>
+      </ImageGallery>
 
       {/* Featured Section */}
       <Section>

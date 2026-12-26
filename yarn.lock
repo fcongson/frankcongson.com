@@ -286,10 +286,10 @@
   resolved "https://npm.pkg.github.com/download/@fcongson/lagom-tokens/2.0.0/3a2bb3613bd358df1ebc0f1b434be7c18aad3e66#3a2bb3613bd358df1ebc0f1b434be7c18aad3e66"
   integrity sha512-wkFT6IGNGDUxHff8LH9njd79JzuP1Vb1cKgZ8q5YXhGVuMM7hrvI1UFkDlIOskPVD7qAmjfRx7tgNZvERotODg==
 
-"@fcongson/lagom-ui@^2.0.0":
-  version "2.0.0"
-  resolved "https://npm.pkg.github.com/download/@fcongson/lagom-ui/2.0.0/bc47736098e8f039ebde285011d6c84e7d7d96b6#bc47736098e8f039ebde285011d6c84e7d7d96b6"
-  integrity sha512-+ngAGxY2DH55t+DjVVW43RE3D+OnRgMtqV8rYd1Gj52EAUZ+At7IVbmmov7QCdNr2J+StRJY76UeewGb8fSSIA==
+"@fcongson/lagom-ui@^2.1.0":
+  version "2.1.0"
+  resolved "https://npm.pkg.github.com/download/@fcongson/lagom-ui/2.1.0/6232e0305e6e9711479b010d1854bee18fe1be3a#6232e0305e6e9711479b010d1854bee18fe1be3a"
+  integrity sha512-WaFdG2TezpBeb1sIK+ILyhcWc/wrF0MuYhIk15FYaZEB/iKOgVTiNnYbMBQulPIFZFZBTaEE8kIVQesAa3SdEg==
   dependencies:
     "@fcongson/lagom-tokens" "^2.0.0"
     "@growthbook/growthbook-react" "^1.3.1"
@@ -3196,6 +3196,11 @@ ignore@^7.0.5:
   version "7.0.5"
   resolved "https://registry.yarnpkg.com/ignore/-/ignore-7.0.5.tgz#4cb5f6cd7d4c7ab0365738c7aea888baa6d7efd9"
   integrity sha512-Hs59xBNfUIunMFgWAbGX5cq6893IbWg4KnrjbYwX3tx0ztorVgTDA6B2sxf8ejHJ4wz8BqGUMYlnzNBer5NvGg==
+
+image-size@^2:
+  version "2.4.0"
+  resolved "https://registry.yarnpkg.com/image-size/-/image-size-2.4.0.tgz#1d1f0d0cd57989447c6db22e07b0732f7b1ec97e"
+  integrity sha512-eGePLgMFrKqI7uDdbn961p+yrb1UbpU2pB/918H+FEhUc9Vtsh59x7hfBN+oa0rpxeTo3tiNOmR5O47AWbWwTw==
 
 import-fresh@^3.2.1:
   version "3.3.0"
